@@ -1,4 +1,4 @@
 <h1> 프로그래머스 </h1>
 <ol>
-  <li>Level 1</li>
+  <a href="https://github.com/Lee-Min-Jung/coding_test_practice.wiki.git"><li>Level 1</li></a>
 </ol>
