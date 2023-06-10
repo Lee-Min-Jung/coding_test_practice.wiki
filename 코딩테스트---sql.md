@@ -1,6 +1,4 @@
-<details>
 <div markdown="1">
 <h2>한 번에 못 푼 문제 모음</h2>
 <li>[조건에 맞는 회원 수 구하기](https://github.com/Lee-Min-Jung/coding_test_practice/tree/master/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/lv1/131535.%E2%80%85%EC%A1%B0%EA%B1%B4%EC%97%90%E2%80%85%EB%A7%9E%EB%8A%94%E2%80%85%ED%9A%8C%EC%9B%90%EC%88%98%E2%80%85%EA%B5%AC%ED%95%98%EA%B8%B0)</li>
 </div>
-</details>
